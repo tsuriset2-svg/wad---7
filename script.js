@@ -52,5 +52,9 @@ function validateForm(){
         valid=false
     }
 
+    if(valid){
+        alert("Registration Successful")
+    }
+
     return valid
 }
