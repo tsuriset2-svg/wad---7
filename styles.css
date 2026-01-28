@@ -1,0 +1,59 @@
+body{
+    font-family: "Trebuchet MS", "Segoe UI", Tahoma, Arial;
+    background-color: #fff4e6;
+}
+
+h2{
+    text-align: center;
+    color: #e1701a;
+    margin-top: auto;
+}
+
+form{
+    width: 340px;
+    margin: auto;
+    padding: 24px 22px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 18px;
+}
+
+form div{
+    margin-bottom: 14px;
+}
+
+input[type=text],
+input[type=password]{
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #cccccc;
+    margin-top: 6px;
+    box-sizing: border-box;
+    border-radius: 18px;
+}
+
+input[type=radio],
+input[type=checkbox]{
+    margin-right: 6px;
+    margin-top: 6px;
+}
+
+input[type=submit]{
+    width: 100%;
+    padding: 10px;
+    background-color: #e1701a;
+    color: white;
+    border: none;
+    border-radius: 18px;
+    cursor: pointer;
+}
+
+input[type=submit]:hover{
+    background-color: #cf5c0f;
+}
+
+.error{
+    margin-top: 4px;
+    color: #d63031;
+    font-size: 12px;
+}

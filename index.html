@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration Form</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<h2>Registration Form</h2>
+
+<form onsubmit="return validateForm()">
+
+<div>
+    Name:<br>
+    <input type="text" id="name" placeholder="Enter your name">
+    <div class="error" id="nameError"></div>
+</div>
+
+<div>
+    Email:<br>
+    <input type="text" id="email" placeholder="Enter your email">
+    <div class="error" id="emailError"></div>
+</div>
+
+<div>
+    Password:<br>
+    <input type="password" id="password" placeholder="Enter your password">
+    <div class="error" id="passwordError"></div>
+</div>
+
+<div>
+    Confirm Password:<br>
+    <input type="password" id="confirmPassword" placeholder="Confirm your Password">
+    <div class="error" id="confirmPasswordError"></div>
+</div>
+
+<div>
+    Mobile Number:<br>
+    <input type="text" id="mobile" placeholder="10-Digit Mobile Number">
+    <div class="error" id="mobileError"></div>
+</div>
+
+<div>
+    Gender:<br>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <div class="error" id="genderError"></div>
+</div>
+
+<div>
+    <input type="checkbox" id="terms"> I accept Terms & Conditions
+    <div class="error" id="termsError"></div>
+</div>
+
+<div>
+    <input type="submit" value="Register">
+</div>
+
+</form>
+
+<script src="script.js"></script>
+
+</body>
+</html>
